@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HR Leave Tracker 🏢
 
 A modern, full-stack leave management system built with React and Node.js. This application allows employees to request leaves and HR/Admin users to manage and approve/reject leave requests.
@@ -211,3 +212,6 @@ If you encounter any issues or have questions, please:
 ---
 
 Made with ❤️ for efficient leave management
+=======
+# HR-Leave-Tracking
+>>>>>>> 4f1cc7af4852dcd3b0fa9ac4cc1e920b766e39e9
