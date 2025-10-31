@@ -1,0 +1,38 @@
+{
+  "name": "hr-leave-tracker",
+  "version": "1.0.0",
+  "description": "A modern full-stack leave management system for HR departments",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start.sh",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "test": "cd frontend && npm test"
+  },
+  "keywords": [
+    "hr",
+    "leave-management",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "jwt",
+    "authentication"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  }
+}
